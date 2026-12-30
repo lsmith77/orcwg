@@ -106,6 +106,8 @@ see the [related FAQ entry](https://github.com/orcwg/cra-hub/issues/292).
 For example, accepting a generic Policy from a Foundation acting as Steward may be a prerequisite for creating a Project or for that
 Project to be admitted to the foundation.
 
+A Project that is its own Steward can also link its Policy from the `project.steward.cybersecurity-policy` field of its [OpenSSF Security Insights](https://github.com/ossf/security-insights) file (`security-insights.yml`), so that tools can find it.
+
 The Project and the Steward also need to agree on how chnages to the Policy are introduced, in order to align legal requirements with the
 Project's current practices (for example: bug tracking tools, communication methods).
 
@@ -122,7 +124,7 @@ The policy for effective vulnerability handling should form part of the overall 
 - documenting vulnerabilities - understood here as documenting fixed or otherwise mitigated vulnerabilities once they become public. Projects may use techniques
 such CVE/EUVD entries or security advisories (in textual and/or machine-readable formats). All such vulnerabilities should be documented, with the
 documentation made available in a location that is easy for users to find, e.g., via a link in `SECURITY.md` or on the Project's Security
-web page.
+web page. Machine-readable advisory feeds, such as CSAF or OSV, can also be listed in `project.vulnerability-reporting.advisories` in the Project's `security-insights.yml`.
 - addressing vulnerabilities - the policy should define how the Project handles vulnerabilities, including triage and prioritization.
 This is a part of the typical security processes of Open Source Projects.
 - remediating vulnerabilities - the policy should define how the Project remediates vulnerabilities, wether through fixes or mitigations.
@@ -466,7 +468,7 @@ References: 24(3), Directive 2022/2555
 
 What Stewards and Projects will need:
 
-- Documentation identifying the main CSIRT for each Project. This information may, for example, be included in the Project’s source code files, such as `SECURITY.md`.
+- Documentation identifying the main CSIRT for each Project. This information may, for example, be included in the Project’s source code files, such as `SECURITY.md`. A Project that is its own Steward can also record it in the `project.steward.csirt` field of its `security-insights.yml`.
 
 What resources could be created to help fulfill this requirement:
 
